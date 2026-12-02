@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" lang="en" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Components of population change</title><desc id="svg-desc">Natural change of minus 30 and net migration of plus 230 give an increase of 200 people.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="48" y="66" fill="#17283c" font-size="35" text-anchor="start" font-weight="700">Components of population change</text>
+<path d="M48 91 L912 91" fill="none" stroke="#c7cfd6" stroke-width="2"/>
+<rect x="45" y="235" width="205" height="84" fill="#17283c"/>
+<text x="147.5" y="286.0" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">Start: 9,900</text>
+<rect x="268" y="235" width="205" height="84" fill="#934520"/>
+<text x="370.5" y="286.0" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">Natural: −30</text>
+<rect x="490" y="235" width="205" height="84" fill="#236650"/>
+<text x="592.5" y="286.0" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">Migration: +230</text>
+<rect x="712" y="235" width="205" height="84" fill="#17283c"/>
+<text x="814.5" y="286.0" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">End: 10,100</text>
+<path d="M250 277 L266 277" fill="none" stroke="#17283c" stroke-width="4"/>
+<path d="M251.0 270.0 L266 277 L251.0 284.0" fill="none" stroke="#17283c" stroke-width="4"/>
+<path d="M473 277 L489 277" fill="none" stroke="#17283c" stroke-width="4"/>
+<path d="M474.0 270.0 L489 277 L474.0 284.0" fill="none" stroke="#17283c" stroke-width="4"/>
+<path d="M695 277 L711 277" fill="none" stroke="#17283c" stroke-width="4"/>
+<path d="M696.0 270.0 L711 277 L696.0 284.0" fill="none" stroke="#17283c" stroke-width="4"/>
+<text x="367" y="381" fill="#17283c" font-size="26" text-anchor="middle" font-weight="500">120 − 150</text>
+<text x="596" y="381" fill="#17283c" font-size="26" text-anchor="middle" font-weight="500">460 − 230</text>
+<text x="48" y="550" fill="#17283c" font-size="23" text-anchor="start" font-weight="500">Total change: +200 residents</text>
+</g></svg>

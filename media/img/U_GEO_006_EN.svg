@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" lang="en" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Catchment water balance</title><desc id="svg-desc">600 mm of precipitation balance 430 mm of evapotranspiration, 150 mm runoff and a 20 mm storage increase.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="48" y="66" fill="#17283c" font-size="35" text-anchor="start" font-weight="700">Catchment water balance</text>
+<path d="M48 91 L912 91" fill="none" stroke="#c7cfd6" stroke-width="2"/>
+<rect x="305" y="133" width="350" height="73" fill="#155d82"/>
+<text x="480.0" y="178.5" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">Precipitation: 600 mm</text>
+<path d="M480 206 L480 260" fill="none" stroke="#155d82" stroke-width="4"/>
+<path d="M487.0 245.0 L480 260 L473.0 245.0" fill="none" stroke="#155d82" stroke-width="4"/>
+<rect x="310" y="260" width="340" height="73" fill="#d9e6eb"/>
+<text x="480.0" y="305.5" fill="#17283c" font-size="26" text-anchor="middle" font-weight="500">Catchment</text>
+<path d="M480 333 L193.0 423" fill="none" stroke="#934520" stroke-width="4"/>
+<path d="M209.4073054035512 425.1909654024195 L193.0 423 L205.2182061515807 411.832393343358" fill="none" stroke="#934520" stroke-width="4"/>
+<rect x="30" y="425" width="326" height="70" fill="#934520"/>
+<text x="193.0" y="469.0" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">ET: 430 mm</text>
+<path d="M480 333 L480.0 423" fill="none" stroke="#155d82" stroke-width="4"/>
+<path d="M487.0 408.0 L480.0 423 L473.0 408.0" fill="none" stroke="#155d82" stroke-width="4"/>
+<rect x="370" y="425" width="220" height="70" fill="#155d82"/>
+<text x="480.0" y="469.0" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">Q: 150 mm</text>
+<path d="M480 333 L765.0 423" fill="none" stroke="#236650" stroke-width="4"/>
+<path d="M752.8041795985475 411.8079508250045 L765.0 423 L748.5883404474282 425.1581081368825" fill="none" stroke="#236650" stroke-width="4"/>
+<rect x="605" y="425" width="320" height="70" fill="#236650"/>
+<text x="765.0" y="469.0" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">ΔS: +20 mm</text>
+<text x="48" y="550" fill="#17283c" font-size="23" text-anchor="start" font-weight="500">All terms refer to the same area and period.</text>
+</g></svg>

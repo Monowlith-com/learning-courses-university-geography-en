@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" lang="en" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Longitude spacing on a sphere</title><desc id="svg-desc">One degree of longitude along a parallel is about 111 km at the equator and 55.5 km at 60°.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="48" y="66" fill="#17283c" font-size="35" text-anchor="start" font-weight="700">Longitude spacing on a sphere</text>
+<path d="M48 91 L912 91" fill="none" stroke="#c7cfd6" stroke-width="2"/>
+<circle cx="276" cy="309" r="154" fill="#eff5f7" stroke="#155d82" stroke-width="3"/>
+<path d="M276 155 C190 192 190 426 276 463 M276 155 C365 192 365 426 276 463" fill="none" stroke="#647181" stroke-width="2"/>
+<path d="M122 309 Q276 386 430 309 M143 232 Q276 276 409 232" fill="none" stroke="#155d82" stroke-width="4"/>
+<path d="M276 155 C228 198 224 410 276 463 M276 155 C325 198 327 412 276 463" fill="none" stroke="#934520" stroke-width="3"/>
+<path d="M425 232 L494 232" fill="none" stroke="#647181" stroke-width="2"/>
+<path d="M430 314 L494 314" fill="none" stroke="#647181" stroke-width="2"/>
+<text x="518" y="237" fill="#17283c" font-size="27" text-anchor="start" font-weight="500">60° latitude</text>
+<text x="518" y="271" fill="#17283c" font-size="24" text-anchor="start" font-weight="500">≈ 55.5 km per degree</text>
+<text x="518" y="328" fill="#17283c" font-size="27" text-anchor="start" font-weight="500">Equator</text>
+<text x="518" y="362" fill="#17283c" font-size="24" text-anchor="start" font-weight="500">≈ 111 km per degree</text>
+<text x="48" y="550" fill="#17283c" font-size="23" text-anchor="start" font-weight="500">Spherical model · schematic line spacing</text>
+</g></svg>

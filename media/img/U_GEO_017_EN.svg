@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" lang="en" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Walking and waiting at different times</title><desc id="svg-desc">In the morning 8 walking minutes and 3 waiting minutes give 11. In the evening 8 and 12 give 20.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="48" y="66" fill="#17283c" font-size="35" text-anchor="start" font-weight="700">Walking and waiting at different times</text>
+<path d="M48 91 L912 91" fill="none" stroke="#c7cfd6" stroke-width="2"/>
+<text x="216" y="256" fill="#17283c" font-size="25" text-anchor="end" font-weight="500">Morning</text>
+<rect x="241" y="220" width="216" height="52" fill="#155d82"/>
+<rect x="457" y="220" width="81" height="52" fill="#934520"/>
+<text x="349" y="255" fill="#fff" font-size="24" text-anchor="middle" font-weight="500">8</text>
+<text x="497.5" y="255" fill="#fff" font-size="24" text-anchor="middle" font-weight="500">3</text>
+<text x="554" y="255" fill="#17283c" font-size="24" text-anchor="start" font-weight="500">11 min</text>
+<text x="216" y="398" fill="#17283c" font-size="25" text-anchor="end" font-weight="500">Evening</text>
+<rect x="241" y="362" width="216" height="52" fill="#155d82"/>
+<rect x="457" y="362" width="324" height="52" fill="#934520"/>
+<text x="349" y="397" fill="#fff" font-size="24" text-anchor="middle" font-weight="500">8</text>
+<text x="619.0" y="397" fill="#fff" font-size="24" text-anchor="middle" font-weight="500">12</text>
+<text x="797" y="397" fill="#17283c" font-size="24" text-anchor="start" font-weight="500">20 min</text>
+<path d="M646 169 L646 459" fill="none" stroke="#236650" stroke-width="3" stroke-dasharray="11 7"/>
+<text x="646" y="146" fill="#17283c" font-size="23" text-anchor="middle" font-weight="500">15-min threshold</text>
+<rect x="242" y="499" width="25" height="21" fill="#155d82"/>
+<text x="280" y="517" fill="#17283c" font-size="23" text-anchor="start" font-weight="500">Walking</text>
+<rect x="466" y="499" width="25" height="21" fill="#934520"/>
+<text x="504" y="517" fill="#17283c" font-size="23" text-anchor="start" font-weight="500">Waiting</text>
+</g></svg>

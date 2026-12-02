@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" lang="en" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Sample and population</title><desc id="svg-desc">75 percent of paths are main paths with 40 percent shade, and 25 percent are minor paths with 80 percent shade.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="48" y="66" fill="#17283c" font-size="35" text-anchor="start" font-weight="700">Sample and population</text>
+<path d="M48 91 L912 91" fill="none" stroke="#c7cfd6" stroke-width="2"/>
+<rect x="64" y="166" width="630" height="87" fill="#155d82"/>
+<text x="379.0" y="218.5" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">Main paths · 75%</text>
+<rect x="694" y="166" width="210" height="87" fill="#236650"/>
+<text x="799" y="220" fill="#fff" font-size="22" text-anchor="middle" font-weight="500">Minor paths · 25%</text>
+<rect x="64" y="314" width="405" height="80" fill="#d9e6eb"/>
+<text x="266.5" y="363.0" fill="#17283c" font-size="26" text-anchor="middle" font-weight="500">4 of 10 shaded</text>
+<rect x="498" y="314" width="405" height="80" fill="#d9e6eb"/>
+<text x="700.5" y="363.0" fill="#17283c" font-size="26" text-anchor="middle" font-weight="500">8 of 10 shaded</text>
+<path d="M350 254 L275 311" fill="none" stroke="#17283c" stroke-width="4"/>
+<path d="M291.1780157845814 307.49688634585834 L275 311 L282.70685003911166 296.35061562813496" fill="none" stroke="#17283c" stroke-width="4"/>
+<path d="M799 254 L703 311" fill="none" stroke="#17283c" stroke-width="4"/>
+<path d="M719.4715924366991 309.3609018945536 L703 311 L712.3240498785229 297.3229354807833" fill="none" stroke="#17283c" stroke-width="4"/>
+<text x="48" y="550" fill="#17283c" font-size="23" text-anchor="start" font-weight="500">Weighted: 50% · Unweighted sample: 60%</text>
+</g></svg>

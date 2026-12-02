@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" lang="en" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Two routes to a park</title><desc id="svg-desc">A reaches the park via 350 m and 400 m. B uses 500 m plus either 550 m or the new 330 m edge.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="48" y="66" fill="#17283c" font-size="35" text-anchor="start" font-weight="700">Two routes to a park</text>
+<path d="M48 91 L912 91" fill="none" stroke="#c7cfd6" stroke-width="2"/>
+<path d="M125 187 L395 187 L804 313 M125 444 L395 444 L804 313" fill="none" stroke="#155d82" stroke-width="6"/>
+<path d="M395 444 Q662 507 804 313" fill="none" stroke="#236650" stroke-width="5" stroke-dasharray="12 9"/>
+<circle cx="125" cy="187" r="11" fill="#17283c" stroke="#17283c" stroke-width="3"/>
+<text x="125" y="157" fill="#17283c" font-size="24" text-anchor="middle" font-weight="500">A</text>
+<circle cx="125" cy="444" r="11" fill="#17283c" stroke="#17283c" stroke-width="3"/>
+<text x="125" y="485" fill="#17283c" font-size="24" text-anchor="middle" font-weight="500">B</text>
+<circle cx="395" cy="187" r="11" fill="#17283c" stroke="#17283c" stroke-width="3"/>
+<text x="395" y="157" fill="#17283c" font-size="24" text-anchor="middle" font-weight="500">Crossing A</text>
+<circle cx="395" cy="444" r="11" fill="#17283c" stroke="#17283c" stroke-width="3"/>
+<text x="395" y="485" fill="#17283c" font-size="24" text-anchor="middle" font-weight="500">Crossing B</text>
+<circle cx="804" cy="313" r="11" fill="#17283c" stroke="#17283c" stroke-width="3"/>
+<text x="804" y="283" fill="#17283c" font-size="24" text-anchor="middle" font-weight="500">Park</text>
+<text x="246" y="165" fill="#17283c" font-size="24" text-anchor="middle" font-weight="500">350 m</text>
+<text x="609" y="225" fill="#17283c" font-size="24" text-anchor="start" font-weight="500">400 m</text>
+<text x="246" y="421" fill="#17283c" font-size="24" text-anchor="middle" font-weight="500">500 m</text>
+<text x="611" y="348" fill="#17283c" font-size="24" text-anchor="start" font-weight="500">550 m</text>
+<text x="640" y="496" fill="#236650" font-size="24" text-anchor="start" font-weight="500">New: 330 m</text>
+<text x="48" y="550" fill="#17283c" font-size="23" text-anchor="start" font-weight="500">Schematic network · numbers give edge lengths.</text>
+</g></svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" lang="en" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Logistics shares across two areas</title><desc id="svg-desc">Logistics is 12 percent of regional employment and 8 percent in the reference area.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="48" y="66" fill="#17283c" font-size="35" text-anchor="start" font-weight="700">Logistics shares across two areas</text>
+<path d="M48 91 L912 91" fill="none" stroke="#c7cfd6" stroke-width="2"/>
+<text x="252" y="128" fill="#17283c" font-size="21" text-anchor="start" font-weight="500">Share of logistics jobs (%)</text>
+<path d="M252.0 143 L252.0 509" fill="none" stroke="#cdd5dc" stroke-width="2"/>
+<text x="252.0" y="538" fill="#17283c" font-size="19" text-anchor="middle" font-weight="500">0</text>
+<path d="M379.5 143 L379.5 509" fill="none" stroke="#cdd5dc" stroke-width="2"/>
+<text x="379.5" y="538" fill="#17283c" font-size="19" text-anchor="middle" font-weight="500">4</text>
+<path d="M507.0 143 L507.0 509" fill="none" stroke="#cdd5dc" stroke-width="2"/>
+<text x="507.0" y="538" fill="#17283c" font-size="19" text-anchor="middle" font-weight="500">8</text>
+<path d="M634.5 143 L634.5 509" fill="none" stroke="#cdd5dc" stroke-width="2"/>
+<text x="634.5" y="538" fill="#17283c" font-size="19" text-anchor="middle" font-weight="500">12</text>
+<path d="M762.0 143 L762.0 509" fill="none" stroke="#cdd5dc" stroke-width="2"/>
+<text x="762.0" y="538" fill="#17283c" font-size="19" text-anchor="middle" font-weight="500">16</text>
+<text x="234" y="193.0" fill="#17283c" font-size="23" text-anchor="end" font-weight="500">Region</text>
+<rect x="252" y="165.0" width="382.5" height="40" fill="#155d82"/>
+<text x="649.5" y="193.0" fill="#17283c" font-size="23" text-anchor="start" font-weight="500">600 / 5,000</text>
+<text x="234" y="360.0" fill="#17283c" font-size="23" text-anchor="end" font-weight="500">Reference area</text>
+<rect x="252" y="332.0" width="255.0" height="40" fill="#934520"/>
+<text x="522.0" y="360.0" fill="#17283c" font-size="23" text-anchor="start" font-weight="500">20,000 / 250,000</text>
+</g></svg>

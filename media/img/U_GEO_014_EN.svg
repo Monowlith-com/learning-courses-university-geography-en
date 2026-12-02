@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" lang="en" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Four cells and two groupings</title><desc id="svg-desc">For the sequence 2, 2, 8, 8, mixed groups give means of 5 and 5, while adjacent groups give 2 and 8.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="48" y="66" fill="#17283c" font-size="35" text-anchor="start" font-weight="700">Four cells and two groupings</text>
+<path d="M48 91 L912 91" fill="none" stroke="#c7cfd6" stroke-width="2"/>
+<rect x="94" y="160" width="159" height="79" fill="#155d82"/>
+<text x="173.5" y="208.5" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">2</text>
+<rect x="296" y="160" width="159" height="79" fill="#155d82"/>
+<text x="375.5" y="208.5" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">2</text>
+<rect x="498" y="160" width="159" height="79" fill="#236650"/>
+<text x="577.5" y="208.5" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">8</text>
+<rect x="700" y="160" width="159" height="79" fill="#236650"/>
+<text x="779.5" y="208.5" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">8</text>
+<path d="M253 199 L296 199" fill="none" stroke="#647181" stroke-width="3"/>
+<path d="M455 199 L498 199" fill="none" stroke="#647181" stroke-width="3"/>
+<path d="M657 199 L700 199" fill="none" stroke="#647181" stroke-width="3"/>
+<rect x="94" y="298" width="361" height="64" fill="#d9e6eb"/>
+<text x="274.5" y="339.0" fill="#17283c" font-size="26" text-anchor="middle" font-weight="500">Adjacent mean: 2</text>
+<rect x="498" y="298" width="361" height="64" fill="#d9e6eb"/>
+<text x="678.5" y="339.0" fill="#17283c" font-size="26" text-anchor="middle" font-weight="500">Adjacent mean: 8</text>
+<rect x="94" y="438" width="361" height="64" fill="#d9e6eb"/>
+<text x="274.5" y="479.0" fill="#17283c" font-size="26" text-anchor="middle" font-weight="500">Mixed 2 + 8 → 5</text>
+<rect x="498" y="438" width="361" height="64" fill="#d9e6eb"/>
+<text x="678.5" y="479.0" fill="#17283c" font-size="26" text-anchor="middle" font-weight="500">Mixed 2 + 8 → 5</text>
+</g></svg>

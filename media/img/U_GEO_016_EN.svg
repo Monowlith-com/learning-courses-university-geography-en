@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" lang="en" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Two reasons for avoiding a route</title><desc id="svg-desc">Two instances of avoidance are distinguished by lighting and a built barrier.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="48" y="66" fill="#17283c" font-size="35" text-anchor="start" font-weight="700">Two reasons for avoiding a route</text>
+<path d="M48 91 L912 91" fill="none" stroke="#c7cfd6" stroke-width="2"/>
+<rect x="59" y="178" width="334" height="81" fill="#d9e6eb"/>
+<text x="226.0" y="227.5" fill="#17283c" font-size="26" text-anchor="middle" font-weight="500">Dark after sunset</text>
+<path d="M403 218 L501 218" fill="none" stroke="#155d82" stroke-width="4"/>
+<path d="M486.0 211.0 L501 218 L486.0 225.0" fill="none" stroke="#155d82" stroke-width="4"/>
+<rect x="515" y="178" width="381" height="81" fill="#155d82"/>
+<text x="705.5" y="227.5" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">Lighting and time</text>
+<rect x="59" y="337" width="334" height="81" fill="#d9e6eb"/>
+<text x="226.0" y="386.5" fill="#17283c" font-size="26" text-anchor="middle" font-weight="500">Steps along the route</text>
+<path d="M403 377 L501 377" fill="none" stroke="#236650" stroke-width="4"/>
+<path d="M486.0 370.0 L501 377 L486.0 384.0" fill="none" stroke="#236650" stroke-width="4"/>
+<rect x="515" y="337" width="381" height="81" fill="#236650"/>
+<text x="705.5" y="386.5" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">Built barrier</text>
+<text x="48" y="550" fill="#17283c" font-size="23" text-anchor="start" font-weight="500">Both observations concern the same underpass.</text>
+</g></svg>

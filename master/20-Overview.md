@@ -1,0 +1,86 @@
+---
+document_id: "university_geography_en:_index"
+series_id: "university_geography_en:_index"
+series_part: 2
+document_version: "1.0.1"
+created: "2026-11-27"
+updated: "2026-12-02"
+title: "University · Geography"
+author: "Stephan Kühn"
+document_type: "Course overview"
+project_name: "Learning Courses"
+course: "Geography"
+language: "en"
+group: "Course material"
+study_level: "Bachelor foundation"
+study_role: "Course companion"
+categories: ["Education/Learning Courses", "University/Geography"]
+keywords: ["Geography"]
+website: "https://monowlith.com"
+github: "https://github.com/monowlith-com/learning-courses-university-geography-en"
+license: "CC BY-NC-SA 4.0 International"
+---
+
+# Course overview – University · Geography {#kurseinstieg}
+
+## Purpose and entry {#S1}
+
+This bilingual course introduces university-level geography and applies it in two interdisciplinary studies. It is intended for prospective students, beginners and independent learners. Basic arithmetic, percentages and coordinates are sufficient at the start. A GIS is optional for the manual calculations.
+
+You will learn to check maps and data for scale, provenance and dates, explain physical and social processes spatially, and evaluate conclusions against uncertainty. Six modules contain 19 lessons. Every lesson has a figure, a worked example and three exercises with expandable solutions.
+
+## Modules and lessons {#S2}
+
+### M1 – Geographical reasoning
+
+Choose study units, map designs and projections.
+
+- [M1-L1 – Space, place and scale](30-M01-L01.md)
+- [M1-L2 – Reading and designing maps](30-M01-L02.md)
+- [M1-L3 – Coordinates and projections](30-M01-L03.md)
+
+### M2 – Physical geography
+
+Study landforms, climate, water and soils as interacting systems.
+
+- [M2-L1 – Relief, rivers and sediment](30-M02-L01.md)
+- [M2-L2 – Atmosphere, climate and climate comparison](30-M02-L02.md)
+- [M2-L3 – Catchment water balance](30-M02-L03.md)
+- [M2-L4 – Soils, vegetation and site conditions](30-M02-L04.md)
+
+### M3 – Human geography
+
+Analyse population, cities, the economy and participation spatially.
+
+- [M3-L1 – Population, mobility and migration](30-M03-L01.md)
+- [M3-L2 – Urban regions and accessibility](30-M03-L02.md)
+- [M3-L3 – Economic regions and connections](30-M03-L03.md)
+- [M3-L4 – Territory, participation and environmental justice](30-M03-L04.md)
+
+### M4 – Geoinformatics and remote sensing
+
+Process geodata, assess remotely sensed observations and measure spatial patterns.
+
+- [M4-L1 – GIS data and spatial operations](30-M04-L01.md)
+- [M4-L2 – Remote sensing and land cover](30-M04-L02.md)
+- [M4-L3 – Spatial statistics and aggregation](30-M04-L03.md)
+
+### M5 – Empirical methods
+
+Design and combine appropriate sampling and qualitative methods.
+
+- [M5-L1 – Fieldwork and quantitative sampling](30-M05-L01.md)
+- [M5-L2 – Interviews, observation and qualitative analysis](30-M05-L02.md)
+- [M5-L3 – Mixed methods and reproducibility](30-M05-L03.md)
+
+### M6 – Applied projects
+
+Study stormwater and green space access with scenarios and sensitivity tests.
+
+- [M6-L1 – Project: Stormwater in an urban neighbourhood](30-M06-L01.md)
+- [M6-L2 – Project: Access to green space](30-M06-L02.md)
+
+## Course companions {#S3}
+
+- [Study path](50-Study-Path.md)
+- [Sources](60-Sources.md)

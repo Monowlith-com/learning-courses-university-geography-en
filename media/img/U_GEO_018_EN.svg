@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" lang="en" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Runoff volume after unsealing</title><desc id="svg-desc">Modelled volume falls from 610 to 520 cubic metres. With a higher permeable coefficient it falls from 690 to 630.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="48" y="66" fill="#17283c" font-size="35" text-anchor="start" font-weight="700">Runoff volume after unsealing</text>
+<path d="M48 91 L912 91" fill="none" stroke="#c7cfd6" stroke-width="2"/>
+<text x="252" y="128" fill="#17283c" font-size="21" text-anchor="start" font-weight="500">Modelled volume (m³)</text>
+<path d="M252.0 143 L252.0 509" fill="none" stroke="#cdd5dc" stroke-width="2"/>
+<text x="252.0" y="538" fill="#17283c" font-size="19" text-anchor="middle" font-weight="500">0</text>
+<path d="M379.5 143 L379.5 509" fill="none" stroke="#cdd5dc" stroke-width="2"/>
+<text x="379.5" y="538" fill="#17283c" font-size="19" text-anchor="middle" font-weight="500">175</text>
+<path d="M507.0 143 L507.0 509" fill="none" stroke="#cdd5dc" stroke-width="2"/>
+<text x="507.0" y="538" fill="#17283c" font-size="19" text-anchor="middle" font-weight="500">350</text>
+<path d="M634.5 143 L634.5 509" fill="none" stroke="#cdd5dc" stroke-width="2"/>
+<text x="634.5" y="538" fill="#17283c" font-size="19" text-anchor="middle" font-weight="500">525</text>
+<path d="M762.0 143 L762.0 509" fill="none" stroke="#cdd5dc" stroke-width="2"/>
+<text x="762.0" y="538" fill="#17283c" font-size="19" text-anchor="middle" font-weight="500">700</text>
+<text x="234" y="193.0" fill="#17283c" font-size="23" text-anchor="end" font-weight="500">Baseline</text>
+<rect x="252" y="165.0" width="444.42857142857144" height="40" fill="#155d82"/>
+<text x="711.4285714285714" y="193.0" fill="#17283c" font-size="23" text-anchor="start" font-weight="500">610</text>
+<text x="234" y="276.5" fill="#17283c" font-size="23" text-anchor="end" font-weight="500">Unsealed</text>
+<rect x="252" y="248.5" width="378.85714285714283" height="40" fill="#934520"/>
+<text x="645.8571428571429" y="276.5" fill="#17283c" font-size="23" text-anchor="start" font-weight="500">520</text>
+<text x="234" y="360.0" fill="#17283c" font-size="23" text-anchor="end" font-weight="500">Baseline, C ↑</text>
+<rect x="252" y="332.0" width="502.7142857142857" height="40" fill="#236650"/>
+<text x="769.7142857142858" y="360.0" fill="#17283c" font-size="23" text-anchor="start" font-weight="500">690</text>
+<text x="234" y="443.5" fill="#17283c" font-size="23" text-anchor="end" font-weight="500">Unsealed, C ↑</text>
+<rect x="252" y="415.5" width="459.0" height="40" fill="#647181"/>
+<text x="726.0" y="443.5" fill="#17283c" font-size="23" text-anchor="start" font-weight="500">630</text>
+</g></svg>

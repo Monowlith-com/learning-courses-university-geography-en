@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" lang="en" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">A buffer and its boundary case</title><desc id="svg-desc">A 200 m buffer around the school contains A, B is outside and C falls on its boundary.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="48" y="66" fill="#17283c" font-size="35" text-anchor="start" font-weight="700">A buffer and its boundary case</text>
+<path d="M48 91 L912 91" fill="none" stroke="#c7cfd6" stroke-width="2"/>
+<circle cx="365" cy="350" r="180" fill="#e7f1f7" stroke="#155d82" stroke-width="3"/>
+<path d="M365 350 L545 350" fill="none" stroke="#155d82" stroke-width="3" stroke-dasharray="8 5"/>
+<circle cx="365" cy="350" r="8" fill="#17283c" stroke="#17283c" stroke-width="3"/>
+<text x="383" y="339" fill="#17283c" font-size="24" text-anchor="start" font-weight="500">School</text>
+<circle cx="473" cy="269" r="8" fill="#236650" stroke="#236650" stroke-width="3"/>
+<text x="491" y="258" fill="#17283c" font-size="24" text-anchor="start" font-weight="500">A</text>
+<circle cx="509" cy="215" r="8" fill="#934520" stroke="#934520" stroke-width="3"/>
+<text x="527" y="204" fill="#17283c" font-size="24" text-anchor="start" font-weight="500">B</text>
+<circle cx="545" cy="350" r="8" fill="#155d82" stroke="#155d82" stroke-width="3"/>
+<text x="563" y="339" fill="#17283c" font-size="24" text-anchor="start" font-weight="500">C</text>
+<text x="630" y="295" fill="#17283c" font-size="26" text-anchor="start" font-weight="500">Radius 200 m</text>
+<text x="630" y="334" fill="#17283c" font-size="23" text-anchor="start" font-weight="500">A inside · B outside</text>
+<text x="630" y="372" fill="#17283c" font-size="23" text-anchor="start" font-weight="500">C on the boundary</text>
+</g></svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" lang="en" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Red and near-infrared reflectance</title><desc id="svg-desc">Two acquisitions have pairs 0.12 and 0.48 and 0.20 and 0.30, yielding NDVI values of 0.60 and 0.20.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="48" y="66" fill="#17283c" font-size="35" text-anchor="start" font-weight="700">Red and near-infrared reflectance</text>
+<path d="M48 91 L912 91" fill="none" stroke="#c7cfd6" stroke-width="2"/>
+<text x="268" y="146" fill="#17283c" font-size="28" text-anchor="middle" font-weight="500">Acquisition 1</text>
+<text x="696" y="146" fill="#17283c" font-size="28" text-anchor="middle" font-weight="500">Acquisition 2</text>
+<path d="M114 431 L416 431" fill="none" stroke="#647181" stroke-width="2"/>
+<rect x="156" y="373.4" width="85" height="57.599999999999994" fill="#934520"/>
+<text x="198" y="358.4" fill="#17283c" font-size="23" text-anchor="middle" font-weight="500">0.12</text>
+<text x="198" y="468" fill="#17283c" font-size="24" text-anchor="middle" font-weight="500">Red</text>
+<rect x="296" y="200.60000000000002" width="85" height="230.39999999999998" fill="#155d82"/>
+<text x="338" y="185.60000000000002" fill="#17283c" font-size="23" text-anchor="middle" font-weight="500">0.48</text>
+<text x="338" y="468" fill="#17283c" font-size="24" text-anchor="middle" font-weight="500">NIR</text>
+<text x="269" y="533" fill="#17283c" font-size="25" text-anchor="middle" font-weight="500">NDVI: 0.60</text>
+<path d="M542 431 L844 431" fill="none" stroke="#647181" stroke-width="2"/>
+<rect x="584" y="335.0" width="85" height="96.0" fill="#934520"/>
+<text x="626" y="320.0" fill="#17283c" font-size="23" text-anchor="middle" font-weight="500">0.20</text>
+<text x="626" y="468" fill="#17283c" font-size="24" text-anchor="middle" font-weight="500">Red</text>
+<rect x="724" y="287.0" width="85" height="144.0" fill="#155d82"/>
+<text x="766" y="272.0" fill="#17283c" font-size="23" text-anchor="middle" font-weight="500">0.30</text>
+<text x="766" y="468" fill="#17283c" font-size="24" text-anchor="middle" font-weight="500">NIR</text>
+<text x="697" y="533" fill="#17283c" font-size="25" text-anchor="middle" font-weight="500">NDVI: 0.20</text>
+<path d="M480 132 L480 500" fill="none" stroke="#cad1d8" stroke-width="2"/>
+</g></svg>

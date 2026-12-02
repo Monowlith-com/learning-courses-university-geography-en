@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" lang="en" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Access to a cool place</title><desc id="svg-desc">West reaches 60 percent. East reaches 30 percent initially and 50 percent in the intervention model.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="48" y="66" fill="#17283c" font-size="35" text-anchor="start" font-weight="700">Access to a cool place</text>
+<path d="M48 91 L912 91" fill="none" stroke="#c7cfd6" stroke-width="2"/>
+<text x="252" y="128" fill="#17283c" font-size="21" text-anchor="start" font-weight="500">Modelled access (%)</text>
+<path d="M252.0 143 L252.0 509" fill="none" stroke="#cdd5dc" stroke-width="2"/>
+<text x="252.0" y="538" fill="#17283c" font-size="19" text-anchor="middle" font-weight="500">0</text>
+<path d="M379.5 143 L379.5 509" fill="none" stroke="#cdd5dc" stroke-width="2"/>
+<text x="379.5" y="538" fill="#17283c" font-size="19" text-anchor="middle" font-weight="500">25</text>
+<path d="M507.0 143 L507.0 509" fill="none" stroke="#cdd5dc" stroke-width="2"/>
+<text x="507.0" y="538" fill="#17283c" font-size="19" text-anchor="middle" font-weight="500">50</text>
+<path d="M634.5 143 L634.5 509" fill="none" stroke="#cdd5dc" stroke-width="2"/>
+<text x="634.5" y="538" fill="#17283c" font-size="19" text-anchor="middle" font-weight="500">75</text>
+<path d="M762.0 143 L762.0 509" fill="none" stroke="#cdd5dc" stroke-width="2"/>
+<text x="762.0" y="538" fill="#17283c" font-size="19" text-anchor="middle" font-weight="500">100</text>
+<text x="234" y="193.0" fill="#17283c" font-size="23" text-anchor="end" font-weight="500">West</text>
+<rect x="252" y="165.0" width="306.0" height="40" fill="#155d82"/>
+<text x="573.0" y="193.0" fill="#17283c" font-size="23" text-anchor="start" font-weight="500">60 %</text>
+<text x="234" y="304.3333333333333" fill="#17283c" font-size="23" text-anchor="end" font-weight="500">East baseline</text>
+<rect x="252" y="276.3333333333333" width="153.0" height="40" fill="#934520"/>
+<text x="420.0" y="304.3333333333333" fill="#17283c" font-size="23" text-anchor="start" font-weight="500">30 %</text>
+<text x="234" y="415.66666666666663" fill="#17283c" font-size="23" text-anchor="end" font-weight="500">East after</text>
+<rect x="252" y="387.66666666666663" width="255.0" height="40" fill="#236650"/>
+<text x="522.0" y="415.66666666666663" fill="#17283c" font-size="23" text-anchor="start" font-weight="500">50 %</text>
+</g></svg>

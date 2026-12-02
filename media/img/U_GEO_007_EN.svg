@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" lang="en" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Idealised soil profile</title><desc id="svg-desc">An example profile shows A, B and C horizons with root density decreasing downwards.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="48" y="66" fill="#17283c" font-size="35" text-anchor="start" font-weight="700">Idealised soil profile</text>
+<path d="M48 91 L912 91" fill="none" stroke="#c7cfd6" stroke-width="2"/>
+<rect x="75" y="176" width="380" height="88" fill="#5d4739"/>
+<text x="485" y="223" fill="#17283c" font-size="32" text-anchor="start" font-weight="700">A</text>
+<text x="532" y="223" fill="#17283c" font-size="21" text-anchor="start" font-weight="500">Topsoil with organic inputs</text>
+<rect x="75" y="264" width="380" height="133" fill="#956f52"/>
+<text x="485" y="311" fill="#17283c" font-size="32" text-anchor="start" font-weight="700">B</text>
+<text x="532" y="311" fill="#17283c" font-size="21" text-anchor="start" font-weight="500">Altered subsoil</text>
+<rect x="75" y="397" width="380" height="100" fill="#a58161"/>
+<text x="485" y="444" fill="#17283c" font-size="32" text-anchor="start" font-weight="700">C</text>
+<text x="532" y="444" fill="#17283c" font-size="21" text-anchor="start" font-weight="500">Slightly altered material</text>
+<path d="M75 176 L455 176" fill="none" stroke="#236650" stroke-width="5"/>
+<path d="M119 153 L125 178 L115 223 M125 179 Q143 213 143 220" fill="none" stroke="#f5dec1" stroke-width="3"/>
+<path d="M189 153 L195 178 L185 274 M195 179 Q213 213 213 271" fill="none" stroke="#f5dec1" stroke-width="3"/>
+<path d="M251 153 L257 178 L247 245 M257 179 Q275 213 275 242" fill="none" stroke="#f5dec1" stroke-width="3"/>
+<path d="M312 153 L318 178 L308 299 M318 179 Q336 213 336 296" fill="none" stroke="#f5dec1" stroke-width="3"/>
+<path d="M399 153 L405 178 L395 252 M405 179 Q423 213 423 249" fill="none" stroke="#f5dec1" stroke-width="3"/>
+<text x="48" y="550" fill="#17283c" font-size="23" text-anchor="start" font-weight="500">Horizon thickness is schematic</text>
+</g></svg>

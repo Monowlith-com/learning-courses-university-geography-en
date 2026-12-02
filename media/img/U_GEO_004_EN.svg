@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" lang="en" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Longitudinal profile of a river reach</title><desc id="svg-desc">The profile drops 6 m over the first 200 m and another 6 m over the next 600 m.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="48" y="66" fill="#17283c" font-size="35" text-anchor="start" font-weight="700">Longitudinal profile of a river reach</text>
+<path d="M48 91 L912 91" fill="none" stroke="#c7cfd6" stroke-width="2"/>
+<path d="M165 462 L850 462" fill="none" stroke="#17283c" stroke-width="3"/>
+<path d="M165 462 L165 155" fill="none" stroke="#17283c" stroke-width="3"/>
+<path d="M165 462 L850 462" fill="none" stroke="#cdd5dc" stroke-width="2"/>
+<text x="147" y="469" fill="#17283c" font-size="22" text-anchor="end" font-weight="500">0</text>
+<path d="M165 324 L850 324" fill="none" stroke="#cdd5dc" stroke-width="2"/>
+<text x="147" y="331" fill="#17283c" font-size="22" text-anchor="end" font-weight="500">6</text>
+<path d="M165 186 L850 186" fill="none" stroke="#cdd5dc" stroke-width="2"/>
+<text x="147" y="193" fill="#17283c" font-size="22" text-anchor="end" font-weight="500">12</text>
+<path d="M165.0 462 L165.0 472" fill="none" stroke="#17283c" stroke-width="3"/>
+<text x="165.0" y="500" fill="#17283c" font-size="23" text-anchor="middle" font-weight="500">0</text>
+<path d="M325.5 462 L325.5 472" fill="none" stroke="#17283c" stroke-width="3"/>
+<text x="325.5" y="500" fill="#17283c" font-size="23" text-anchor="middle" font-weight="500">200</text>
+<path d="M807.0 462 L807.0 472" fill="none" stroke="#17283c" stroke-width="3"/>
+<text x="807.0" y="500" fill="#17283c" font-size="23" text-anchor="middle" font-weight="500">800</text>
+<path d="M165 186 L325.5 324 L807 462" fill="none" stroke="#155d82" stroke-width="6"/>
+<circle cx="165" cy="186" r="7" fill="#155d82" stroke="#155d82" stroke-width="3"/>
+<circle cx="325.5" cy="324" r="7" fill="#155d82" stroke="#155d82" stroke-width="3"/>
+<circle cx="807" cy="462" r="7" fill="#155d82" stroke="#155d82" stroke-width="3"/>
+<text x="213" y="220" fill="#17283c" font-size="26" text-anchor="start" font-weight="500">3 %</text>
+<text x="615" y="380" fill="#17283c" font-size="26" text-anchor="start" font-weight="500">1 %</text>
+<text x="86" y="132" fill="#17283c" font-size="24" text-anchor="start" font-weight="500">Height above outlet (m)</text>
+<text x="605" y="550" fill="#17283c" font-size="22" text-anchor="start" font-weight="500">Horizontal distance (m)</text>
+</g></svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" lang="en" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">January temperature and anomaly</title><desc id="svg-desc">Site A is 1.5 degrees above its reference mean and site B is 0.5 degrees above. B has the higher absolute temperature.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="48" y="66" fill="#17283c" font-size="35" text-anchor="start" font-weight="700">January temperature and anomaly</text>
+<path d="M48 91 L912 91" fill="none" stroke="#c7cfd6" stroke-width="2"/>
+<text x="240" y="149" fill="#17283c" font-size="25" text-anchor="middle" font-weight="500">Reference (°C)</text>
+<text x="505" y="149" fill="#17283c" font-size="25" text-anchor="middle" font-weight="500">Observation (°C)</text>
+<text x="780" y="149" fill="#17283c" font-size="25" text-anchor="middle" font-weight="500">Anomaly (°C)</text>
+<text x="58" y="249" fill="#17283c" font-size="30" text-anchor="start" font-weight="500">A</text>
+<rect x="145" y="200" width="190" height="80" fill="#d9e6eb"/>
+<text x="240.0" y="249.0" fill="#17283c" font-size="26" text-anchor="middle" font-weight="500">2</text>
+<rect x="410" y="200" width="190" height="80" fill="#155d82"/>
+<text x="505.0" y="249.0" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">3.5</text>
+<rect x="685" y="200" width="190" height="80" fill="#236650"/>
+<text x="780.0" y="249.0" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">+1.5</text>
+<text x="58" y="405" fill="#17283c" font-size="30" text-anchor="start" font-weight="500">B</text>
+<rect x="145" y="356" width="190" height="80" fill="#d9e6eb"/>
+<text x="240.0" y="405.0" fill="#17283c" font-size="26" text-anchor="middle" font-weight="500">8</text>
+<rect x="410" y="356" width="190" height="80" fill="#155d82"/>
+<text x="505.0" y="405.0" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">8.5</text>
+<rect x="685" y="356" width="190" height="80" fill="#236650"/>
+<text x="780.0" y="405.0" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">+0.5</text>
+<text x="48" y="550" fill="#17283c" font-size="23" text-anchor="start" font-weight="500">Anomaly = observed value − local reference mean</text>
+</g></svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" lang="en" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Counts and reporting rates</title><desc id="svg-desc">A reports 300 cases and B reports 80. Rates per 1,000 residents are 10 and 40.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="48" y="66" fill="#17283c" font-size="35" text-anchor="start" font-weight="700">Counts and reporting rates</text>
+<path d="M48 91 L912 91" fill="none" stroke="#c7cfd6" stroke-width="2"/>
+<text x="240" y="158" fill="#17283c" font-size="28" text-anchor="middle" font-weight="650">Report count</text>
+<text x="712" y="158" fill="#17283c" font-size="28" text-anchor="middle" font-weight="650">Per 1,000 residents</text>
+<path d="M475 136 L475 485" fill="none" stroke="#cdd5dc" stroke-width="2"/>
+<circle cx="155" cy="306" r="82" fill="#155d82" stroke="#155d82" stroke-width="3"/>
+<text x="155" y="312" fill="#fff" font-size="25" text-anchor="middle" font-weight="500">300</text>
+<text x="155" y="463" fill="#17283c" font-size="27" text-anchor="middle" font-weight="500">A</text>
+<circle cx="346" cy="306" r="42.34461791853442" fill="#934520" stroke="#934520" stroke-width="3"/>
+<text x="346" y="312" fill="#fff" font-size="25" text-anchor="middle" font-weight="500">80</text>
+<text x="346" y="463" fill="#17283c" font-size="27" text-anchor="middle" font-weight="500">B</text>
+<text x="523" y="277" fill="#17283c" font-size="27" text-anchor="start" font-weight="500">A</text>
+<rect x="581" y="247" width="66.0" height="48" fill="#155d82"/>
+<text x="663.0" y="279" fill="#17283c" font-size="25" text-anchor="start" font-weight="500">10</text>
+<text x="523" y="399" fill="#17283c" font-size="27" text-anchor="start" font-weight="500">B</text>
+<rect x="581" y="369" width="264.0" height="48" fill="#934520"/>
+<text x="861.0" y="401" fill="#17283c" font-size="25" text-anchor="start" font-weight="500">40</text>
+<text x="48" y="550" fill="#17283c" font-size="23" text-anchor="start" font-weight="500">Fictional data · A denominator: 30,000 · B denominator: 2,000</text>
+</g></svg>
