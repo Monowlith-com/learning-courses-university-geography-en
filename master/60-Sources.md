@@ -1,24 +1,27 @@
 ---
-document_id: "university_geography_en:sources"
-series_id: "university_geography_en:_index"
-series_part: 23
-document_version: "1.0.1"
-created: "2026-11-27"
-updated: "2026-12-02"
-title: "Sources"
-author: "Stephan Kühn"
-document_type: "Companion"
-project_name: "Learning Courses"
-course: "Geography"
-language: "en"
-group: "Course material"
-study_level: "Bachelor foundation"
-study_role: "Course companion"
-categories: ["Education/Learning Courses", "University/Geography"]
-keywords: ["References"]
-website: "https://monowlith.com"
-github: "https://github.com/monowlith-com/learning-courses-university-geography-en"
-license: "CC BY-NC-SA 4.0 International"
+document_id: university_geography_en:sources
+series_id: university_geography_en:_index
+series_part: 27
+document_version: 1.0.2
+created: '2026-11-27'
+updated: '2026-12-03'
+title: Sources
+author: Stephan Kühn
+document_type: Companion
+project_name: Learning Courses
+course: Geography
+language: en
+group: Course material
+study_level: Bachelor foundation
+study_role: Course companion
+categories:
+- Education/Learning Courses
+- University/Geography
+keywords:
+- References
+website: https://monowlith.com
+github: https://github.com/monowlith-com/learning-courses-university-geography-en
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Sources {#quellenverzeichnis}
@@ -49,6 +52,17 @@ The references support concepts and curricular choices. Numerical inputs, fictio
 - [U.S. Bureau of Labor Statistics – QCEW Location Quotient Details](<https://www.bls.gov/cew/about-data/location-quotients-explained.htm>) · Calculation and interpretation of the location quotient · Last accessed: 2026-11-27 · Used in: [M3-L3](30-M03-L03.md)
 - [Leyk et al. – The Spatial Allocation of Population: A Review of Large-Scale Gridded Population Data Products, Appendix A](<https://essd.copernicus.org/articles/11/1385/2019/essd-11-1385-2019.pdf>) · 2019, glossary entries on spatial scale and the modifiable areal unit problem · Last accessed: 2026-11-27 · Used in: [M4-L3](30-M04-L03.md)
 - [UK Data Service – Qualitative Data](<https://ukdataservice.ac.uk/learning-hub/qualitative-data/>) · Introduction to interviews, fieldnotes and open responses as qualitative data · Last accessed: 2026-11-27 · Used in: [M5-L2](30-M05-L02.md)
+
+- [UNDRR – Disaster risk](<https://www.undrr.org/terminology/disaster-risk>) · Definition and annotations on exposure, vulnerability and residual risk · Last accessed: 2026-12-03 · Used in: [M7-L1](30-M07-L01.md)
+- [Google Earth Engine – Supervised classification](<https://developers.google.com/earth-engine/guides/classification>) · Workflow and independent validation · Last accessed: 2026-12-03 · Used in: [M7-L2](30-M07-L02.md)
+- [FAO – Good practices for estimating area and assessing accuracy of land change (Olofsson et al., 2014)](<https://www.fao.org/sustainable-forest-management/toolbox/tools/tool-detail/en/c/411863/>) · Research summary on sampling design, error metrics and area estimation · Last accessed: 2026-12-03 · Used in: [M7-L2](30-M07-L02.md)
+- [scikit-learn – Cross-validation: evaluating estimator performance](<https://scikit-learn.org/stable/modules/cross_validation>) · Section on grouped observations and separation of training and test · Last accessed: 2026-12-03 · Used in: [M7-L3](30-M07-L03.md)
+- [UK Government Analysis Function – An Introductory Guide to Multi-Criteria Decision Analysis (MCDA)](<https://analysisfunction.civilservice.gov.uk/policy-store/an-introductory-guide-to-mcda/>) · Sections on value functions, weighting and sensitivity analysis · Last accessed: 2026-12-03 · Used in: [M7-L4](30-M07-L04.md)
+- [Freie Universität Berlin – Geographische Wissenschaften, B.Sc.](<https://www.fu-berlin.de/studium/studienangebot/grundstaendige/geographische_wissenschaft_mono/index.html>) · Module overview: foundations, empirical methods, spatial planning, projects · Last accessed: 2026-12-03 · Used in: [Study path](50-Study-Path.md)
+- [University College London – Geography BSc, 2026 entry](<https://www.ucl.ac.uk/prospective-students/undergraduate/degrees/geography-bsc-2026>) · Core foundations, research design and electives in remote sensing, hazards and geocomputation · Last accessed: 2026-12-03 · Used in: [Study path](50-Study-Path.md)
+- [University of British Columbia – Major in Environment and Sustainability](<https://geog.ubc.ca/undergraduate/ba-environment-sustainability/major/>) · Bachelor: environmental concentration and required research and methods coursework · Last accessed: 2026-12-03 · Used in: [Study path](50-Study-Path.md)
+- [Universität Bonn – M.Sc. Geographie](<https://www.geographie.uni-bonn.de/de/studium/studiengaenge/master/msc>) · Structure: research spectrum, philosophy of science, methods and choice of specialisation · Last accessed: 2026-12-03 · Used in: [Study path](50-Study-Path.md)
+- [Utrecht University – Spatial Planning: Courses](<https://students.uu.nl/en/geo/spatial-planning/academics/courses>) · Master: planning theory, sustainable cities, advanced methodology and electives · Last accessed: 2026-12-03 · Used in: [Study path](50-Study-Path.md)
 
 ## Return to the course {#S2}
 

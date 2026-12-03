@@ -1,24 +1,27 @@
 ---
-document_id: "university_geography_en:_index"
-series_id: "university_geography_en:_index"
+document_id: university_geography_en:_index
+series_id: university_geography_en:_index
 series_part: 2
-document_version: "1.0.1"
-created: "2026-11-27"
-updated: "2026-12-02"
-title: "University · Geography"
-author: "Stephan Kühn"
-document_type: "Course overview"
-project_name: "Learning Courses"
-course: "Geography"
-language: "en"
-group: "Course material"
-study_level: "Bachelor foundation"
-study_role: "Course companion"
-categories: ["Education/Learning Courses", "University/Geography"]
-keywords: ["Geography"]
-website: "https://monowlith.com"
-github: "https://github.com/monowlith-com/learning-courses-university-geography-en"
-license: "CC BY-NC-SA 4.0 International"
+document_version: 1.0.2
+created: '2026-11-27'
+updated: '2026-12-03'
+title: University · Geography
+author: Stephan Kühn
+document_type: Course overview
+project_name: Learning Courses
+course: Geography
+language: en
+group: Course material
+study_level: Bachelor foundation
+study_role: Course companion
+categories:
+- Education/Learning Courses
+- University/Geography
+keywords:
+- Geography
+website: https://monowlith.com
+github: https://github.com/monowlith-com/learning-courses-university-geography-en
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Course overview – University · Geography {#kurseinstieg}
@@ -27,7 +30,7 @@ license: "CC BY-NC-SA 4.0 International"
 
 This bilingual course introduces university-level geography and applies it in two interdisciplinary studies. It is intended for prospective students, beginners and independent learners. Basic arithmetic, percentages and coordinates are sufficient at the start. A GIS is optional for the manual calculations.
 
-You will learn to check maps and data for scale, provenance and dates, explain physical and social processes spatially, and evaluate conclusions against uncertainty. Six modules contain 19 lessons. Every lesson has a figure, a worked example and three exercises with expandable solutions.
+You will learn to check maps and data for scale, provenance and dates, explain physical and social processes spatially, and evaluate conclusions against uncertainty. Seven modules contain 23 lessons. Every lesson has a figure, a worked example and three exercises with expandable solutions.
 
 ## Modules and lessons {#S2}
 
@@ -79,6 +82,15 @@ Study stormwater and green space access with scenarios and sensitivity tests.
 
 - [M6-L1 – Project: Stormwater in an urban neighbourhood](30-M06-L01.md)
 - [M6-L2 – Project: Access to green space](30-M06-L02.md)
+
+### M7 – Spatial research and planning
+
+Elective extension after the foundations: risk, land-cover validation, spatial model evaluation and planning methods.
+
+- [M7-L1 – Natural hazards, exposure and vulnerability](30-M07-L01.md)
+- [M7-L2 – Classifying and validating land cover](30-M07-L02.md)
+- [M7-L3 – Spatial model evaluation and blocked cross-validation](30-M07-L03.md)
+- [M7-L4 – Spatial planning and multi-criteria analysis](30-M07-L04.md)
 
 ## Course companions {#S3}
 
