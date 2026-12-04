@@ -2,7 +2,7 @@
 document_id: university_geography_en:_index
 series_id: university_geography_en:_index
 series_part: 2
-document_version: 1.0.3
+document_version: 1.0.7
 created: '2026-11-27'
 updated: '2026-12-04'
 title: University · Geography
@@ -30,7 +30,7 @@ license: CC BY-NC-SA 4.0 International
 
 This bilingual course introduces university-level geography and applies it in two interdisciplinary studies. It is intended for prospective students, beginners and independent learners. Basic arithmetic, percentages and coordinates are sufficient at the start. A GIS is optional for the manual calculations.
 
-You will learn to check maps and data for scale, provenance and dates, explain physical and social processes spatially, and evaluate conclusions against uncertainty. Eight modules contain 26 lessons. Every lesson has a figure, a worked example and three exercises with expandable solutions.
+You will learn to check maps and data for scale, provenance and dates, explain physical and social processes spatially, and evaluate conclusions against uncertainty. Thirteen modules contain 36 lessons. Every lesson has a figure, a worked example and three exercises with expandable solutions.
 
 ## Modules and lessons {#S2}
 
@@ -99,6 +99,39 @@ Evaluate hydrological models, interpolate spatial data and document independent 
 - [M8-L1 – Hydrological models and model evaluation](30-M08-L01.md)
 - [M8-L2 – Spatial interpolation and uncertainty](30-M08-L02.md)
 - [M8-L3 – Independent research project and data documentation](30-M08-L03.md)
+
+### M9 – Environmental change and adaptive decisions
+
+- [M9-L1 – Remote sensing time series and change detection](30-M09-L01.md)
+- [M9-L2 – Climate risk scenarios and adaptive planning](30-M09-L02.md)
+
+### M10 – Process models in physical geography {#M10}
+
+Model river energy and soil loss; assess physical assumptions and accounting boundaries.
+
+- [M10-L1 – Stream power and channel dynamics](30-M10-L01.md)
+- [M10-L2 – Modelling soil erosion with RUSLE](30-M10-L02.md)
+
+### M11 – Advanced urban and social geography {#M11}
+
+Study trip flows and residential distributions using distinct quantitative models.
+
+- [M11-L1 – Spatial interaction and gravity models](30-M11-L01.md)
+- [M11-L2 – Residential segregation and spatial inequality](30-M11-L02.md)
+
+### M12 – Regional economic development and linkages {#M12}
+
+Investigate employment change and value added using regional economic models.
+
+- [M12-L1 – Regional employment dynamics with shift-share analysis](30-M12-L01.md)
+- [M12-L2 – Spatial value added and input-output models](30-M12-L02.md)
+
+### M13 – Climate and landscape ecology {#M13}
+
+Quantify energy fluxes and ecological connectivity.
+
+- [M13-L1 – Surface energy balance and microclimate](30-M13-L01.md)
+- [M13-L2 – Habitat fragmentation and effective mesh size](30-M13-L02.md)
 
 ## Course companions {#S3}
 

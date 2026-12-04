@@ -1,8 +1,8 @@
 ---
 document_id: university_geography_en:study-path
 series_id: university_geography_en:_index
-series_part: 29
-document_version: 1.0.3
+series_part: 39
+document_version: 1.0.7
 created: '2026-11-27'
 updated: '2026-12-04'
 title: Study path
@@ -34,6 +34,15 @@ Study [relief and rivers](30-M02-L01.md) through [soils](30-M02-L04.md) together
 
 In [GIS](30-M04-L01.md), apply coordinate systems and geometry. [Remote sensing](30-M04-L02.md) leads from reflectance to an index, and [spatial statistics](30-M04-L03.md) from neighbourhoods to a checkable measure. Then plan [sampling](30-M05-L01.md) and [qualitative research](30-M05-L02.md). Compare results in a [mixed-methods analysis](30-M05-L03.md).
 
+- [M9 – Environmental change and adaptive decisions](30-M09-L01.md) — After M4, M7 and M8: compare time series and then develop an adaptation pathway. Extend the independent research project with separate change validation and distributional assessment.
+
+- [M10 – Process models in physical geography](30-M10-L01.md): undergraduate elective extension after M2 and M8-L1; evaluate energy and sediment budgets.
+- [M11 – Advanced urban and social geography](30-M11-L01.md): bachelor–master bridge after M3–M5; estimate interaction models and investigate residential segregation at multiple scales. Then use M8-L3 for a documented research report.
+
+- [M12 – Regional economic development and linkages](30-M12-L01.md): Master extension after M3-L3, M4 and M5. Decompose regional growth, account for value added and examine reference choice, model assumptions and distributional consequences in M8-L3.
+
+- [M13 – Climate and landscape ecology](30-M13-L01.md): After M2, M4 and M7-L2: balance surface energy and evaluate habitat configuration; extend in research project M8-L3.
+
 ## Pathways and self-assessment {#S2}
 
 - Physical emphasis: [climate](30-M02-L02.md), [water balance](30-M02-L03.md), [soils](30-M02-L04.md) and the [stormwater project](30-M06-L01.md).
@@ -63,3 +72,11 @@ The projects practise choosing a study unit, comparing scenarios and communicati
 - [Universität Zürich – MSc Geographie, Modulkatalog 21.09.2026](<https://www.mnf.uzh.ch/dam/jcr%3A5f015297-6653-48f1-80f6-41b70e72322e/GEO_MSc_Modulkatalog_2026-09-21.pdf>) · GEO410/511/512, GEO475 hydrology, GEO877 spatial algorithms, GEO885 GIS project · Last accessed: 2026-12-03
 
 [Course overview](20-Overview.md) · [Sources](60-Sources.md)
+
+- [Universität Bonn – BSc Geographie](<https://www.geographie.uni-bonn.de/de/studium/studiengaenge/bachelor/bsc>) · Studienstruktur, Methoden, Gelände und Wahlbereich · Last accessed: 2026-12-04
+- [UCL – Geography BSc](<https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/geography-bsc>) · Core and optional modules, dissertation · Last accessed: 2026-12-04
+- [UCL – Postgraduate modules](<https://www.ucl.ac.uk/social-historical-sciences/geography/study/postgraduate-taught/postgraduate-modules>) · Specialist postgraduate modules · Last accessed: 2026-12-04
+
+- [University College London – Geography BA (2026 entry)](<https://www.ucl.ac.uk/prospective-students/undergraduate/degrees/geography-ba-2026>) · Core and optional modules, research methods and dissertation, lines 128–155 · Last accessed: 2026-12-04
+- [University College London – Undergraduate Modules](<https://www.ucl.ac.uk/social-historical-sciences/geography/study/undergraduate/undergraduate-modules>) · GEOG0023 Economic Geography; GEOG0024 Development Geography; illustrative module list · Last accessed: 2026-12-04
+- [Universität Bonn – Studienrichtungen M.Sc. Geographie](<https://www.geographie.uni-bonn.de/de/studium/studieninteressierte/master/studienrichtungen>) · Governance & Raum; Entwicklung & Globalisierung; selection in M3/M6 and M4, lines 18–56 · Last accessed: 2026-12-04

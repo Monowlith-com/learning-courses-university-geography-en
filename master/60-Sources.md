@@ -1,8 +1,8 @@
 ---
 document_id: university_geography_en:sources
 series_id: university_geography_en:_index
-series_part: 30
-document_version: 1.0.3
+series_part: 40
+document_version: 1.0.7
 created: '2026-11-27'
 updated: '2026-12-04'
 title: Sources
@@ -61,7 +61,7 @@ The references support concepts and curricular choices. Numerical inputs, fictio
 - [Freie Universität Berlin – Geographische Wissenschaften, B.Sc.](<https://www.fu-berlin.de/studium/studienangebot/grundstaendige/geographische_wissenschaft_mono/index.html>) · Module overview: foundations, empirical methods, spatial planning, projects · Last accessed: 2026-12-03 · Used in: [Study path](50-Study-Path.md)
 - [University College London – Geography BSc, 2026 entry](<https://www.ucl.ac.uk/prospective-students/undergraduate/degrees/geography-bsc-2026>) · Core foundations, research design and electives in remote sensing, hazards and geocomputation · Last accessed: 2026-12-03 · Used in: [Study path](50-Study-Path.md)
 - [University of British Columbia – Major in Environment and Sustainability](<https://geog.ubc.ca/undergraduate/ba-environment-sustainability/major/>) · Bachelor: environmental concentration and required research and methods coursework · Last accessed: 2026-12-03 · Used in: [Study path](50-Study-Path.md)
-- [Universität Bonn – M.Sc. Geographie](<https://www.geographie.uni-bonn.de/de/studium/studiengaenge/master/msc>) · Structure: research spectrum, philosophy of science, methods and choice of specialisation · Last accessed: 2026-12-03 · Used in: [Study path](50-Study-Path.md)
+- [Universität Bonn – M.Sc. Geographie](<https://www.geographie.uni-bonn.de/de/studium/studiengaenge/master/msc>) · Structure: research spectrum, philosophy of science, methods and choice of specialisation · Last accessed: 2026-12-03 · Used in: [Study path](50-Study-Path.md) · [30-M09-L02](30-M09-L02.md), [50-Study-Path](50-Study-Path.md)
 - [Utrecht University – Spatial Planning: Courses](<https://students.uu.nl/en/geo/spatial-planning/academics/courses>) · Master: planning theory, sustainable cities, advanced methodology and electives · Last accessed: 2026-12-03 · Used in: [Study path](50-Study-Path.md)
 
 - [Harmel, Baffaut & Douglas-Mankin – Review and development of ASABE Engineering Practice 621](<https://pubs.usgs.gov/publication/70199027>) · Abstract; intended use, calibration, validation and performance metrics · Last accessed: 2026-12-03 · Used in: [M8-L1](30-M08-L01.md)
@@ -75,6 +75,29 @@ The references support concepts and curricular choices. Numerical inputs, fictio
 - [Universität Heidelberg – Modulhandbuch Master Geographie](<https://www.uni-heidelberg.de/md/chemgeo/studium/geographie_master/modulhandbuch_master_geographie_aktuell.pdf>) · Research groups FH/FP/FG, geographical methods GM · Last accessed: 2026-12-03 · Used in: [Study path](50-Study-Path.md)
 - [Universität Zürich – MSc Geographie, Modulkatalog 21.09.2026](<https://www.mnf.uzh.ch/dam/jcr%3A5f015297-6653-48f1-80f6-41b70e72322e/GEO_MSc_Modulkatalog_2026-09-21.pdf>) · GEO410/511/512, GEO475 hydrology, GEO877 spatial algorithms, GEO885 GIS project · Last accessed: 2026-12-03 · Used in: [Study path](50-Study-Path.md)
 
+- [Universität Bonn – Studienrichtungen M.Sc. Geographie](<https://www.geographie.uni-bonn.de/de/studium/studieninteressierte/master/studienrichtungen>) · Governance & Space; Development & Globalisation; environmental and water profiles · Last retrieved: 2026-12-04 · Use: [M11-L01](30-M11-L01.md), [M11-L02](30-M11-L02.md), [M12-L01](30-M12-L01.md), [M12-L02](30-M12-L02.md)
+- [University College London – Geography: Study Abroad](<https://www.ucl.ac.uk/prospective-students/study-abroad-at-ucl/subjects/geography>) · GEOG0019, GEOG0020, GEOG0023, GEOG0028; representative undergraduate offering, not a compulsory module list · Last retrieved: 2026-12-04 · Use: [M10-L01](30-M10-L01.md), [M10-L02](30-M10-L02.md), [M11-L01](30-M11-L01.md), [M11-L02](30-M11-L02.md)
+- [USGS – Assessment and characterization of ephemeral stream channel stability and mechanisms affecting erosion in Grand Valley, western Colorado, 2018–21](<https://pubs.usgs.gov/publication/sir20235145/full>) · Indexed extract on total stream power, channel geometry and erosion mechanisms · Search index consulted; direct full text not verified: 2026-12-04 · Use: [M10-L01](30-M10-L01.md)
+- [USDA Agricultural Research Service – Description of RUSLE1.06c](<https://www.ars.usda.gov/southeast-area/oxford-ms/national-sedimentation-laboratory/watershed-physical-processes-research/docs/revised-universal-soil-loss-equation-106-description-of-rusle106c/>) · Equation A = R K L S C P; factor definitions · Last retrieved: 2026-12-04 · Use: [M10-L02](30-M10-L02.md)
+- [Jean-Paul Rodrigue – Spatial Interactions and the Gravity Model](<https://transportgeography.org/contents/methods/spatial-interactions-gravity-model/>) · Sections 3–4: distance friction, model family and calibration · Last retrieved: 2026-12-04 · Use: [M11-L01](30-M11-L01.md)
+- [U.S. Census Bureau – Appendix B: Measures of Residential Segregation](<https://www.census.gov/topics/housing/housing-patterns/guidance/appendix-b.html>) · Sections on evenness, exposure, clustering and technical definitions · Last retrieved: 2026-12-04 · Use: [M11-L02](30-M11-L02.md)
+
+- [New Mexico State University – Tools for Understanding Economic Change in Communities (Circular 643)](<https://pubs.nmsu.edu/_circulars/CR643/>) · Shift-share analysis; limitations, lines 120–1829 · Last accessed: 2026-12-04 · Used in: [M12-L01](30-M12-L01.md)
+- [U.S. Bureau of Economic Analysis – What are requirement tables, and how are they formed?](<https://www.bea.gov/help/faq/32>) · Direct and total requirements, lines 3–5 · Last accessed: 2026-12-04 · Used in: [M12-L02](30-M12-L02.md)
+- [OECD – Trade in Value-Added](<https://www.oecd.org/en/topics/sub-issues/trade-in-value-added.html>) · About: origin of value added, backward/forward linkages, ICIO, lines 3728–3748 · Last accessed: 2026-12-04 · Used in: [M12-L02](30-M12-L02.md)
+- [University College London – Undergraduate Modules](<https://www.ucl.ac.uk/social-historical-sciences/geography/study/undergraduate/undergraduate-modules>) · GEOG0023 Economic Geography; GEOG0024 Development Geography; illustrative module list · Last accessed: 2026-12-04 · Used in: [M12-L01](30-M12-L01.md), [M12-L02](30-M12-L02.md)
+- [University College London – Geography BA (2026 entry)](<https://www.ucl.ac.uk/prospective-students/undergraduate/degrees/geography-ba-2026>) · Core and optional modules, research methods and dissertation, lines 128–155 · Last accessed: 2026-12-04 · Used in: [M12-L01](30-M12-L01.md), [M12-L02](30-M12-L02.md)
+
+- [Ruhr-Universität Bochum – Climatology and biogeography](<https://www.geographie.ruhr-uni-bochum.de/studium/modulfuehrer/bachelor-of-arts/klimatologie-und-biogeographie.html.en>) · Module 5000, learning goals, contents and compulsory status, lines 73–114 · Last accessed: 2026-12-04 · [M13-L1](30-M13-L01.md)
+- [KU Eichstätt-Ingolstadt – Lectures in Physical Geography/Landscape Ecology](<https://www.ku.de/en/mgf/geographie/lehrstuehle-professuren/physical-geography/landscape-ecology-and-sustainable-ecosystem-development/teaching/lectures>) · Bachelor G2-P, V1-P; Master GM-2, WP-3, WP-4, lines 49–70 · Last accessed: 2026-12-04 · [M13-L2](30-M13-L02.md)
+- [Penn State – METEO 300: The Surface Layer’s Energy Budget](<https://courses.ems.psu.edu/meteo300/node/790>) · Equations 11.18–11.19; flux definitions and sign conventions, lines 4–28 · Last accessed: 2026-12-04 · [M13-L1](30-M13-L01.md)
+- [Refining intra-patch connectivity measures in landscape fragmentation and connectivity indices (2024)](<https://link.springer.com/article/10.1007/s10980-024-01840-0>) · Appendix A.2, equation 10; structural and functional connectivity, lines 456–483 · Last accessed: 2026-12-04 · [M13-L2](30-M13-L02.md)
+
 ## Return to the course {#S2}
 
 [Course overview](20-Overview.md) · [Study path](50-Study-Path.md)
+- [UCL – Postgraduate modules](<https://www.ucl.ac.uk/social-historical-sciences/geography/study/postgraduate-taught/postgraduate-modules>) · Specialist postgraduate modules · Last accessed: 2026-12-04 · [30-M09-L01](30-M09-L01.md), [30-M09-L02](30-M09-L02.md), [50-Study-Path](50-Study-Path.md)
+- [USGS – Toward consistent change detection across irregular remote sensing time series](<https://www.usgs.gov/publications/toward-consistent-change-detection-across-irregular-remote-sensing-time-series>) · Publication abstract: irregular sampling and change detection · Last accessed: 2026-12-04 · [30-M09-L01](30-M09-L01.md)
+- [IPCC – AR6 WGII Chapter 16: Key risks across sectors and regions](<https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-16/>) · Indexed assessment text: risks, adaptation and uncertainty · Search index consulted; direct full text not verified: 2026-12-04 · [30-M09-L02](30-M09-L02.md)
+- [Universität Bonn – BSc Geographie](<https://www.geographie.uni-bonn.de/de/studium/studiengaenge/bachelor/bsc>) · Studienstruktur, Methoden, Gelände und Wahlbereich · Last accessed: 2026-12-04 · [50-Study-Path](50-Study-Path.md)
+- [UCL – Geography BSc](<https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/geography-bsc>) · Core and optional modules, dissertation · Last accessed: 2026-12-04 · [50-Study-Path](50-Study-Path.md)
