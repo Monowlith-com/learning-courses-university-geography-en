@@ -2,9 +2,9 @@
 document_id: university_geography_en:_index
 series_id: university_geography_en:_index
 series_part: 2
-document_version: 1.0.2
+document_version: 1.0.3
 created: '2026-11-27'
-updated: '2026-12-03'
+updated: '2026-12-04'
 title: University · Geography
 author: Stephan Kühn
 document_type: Course overview
@@ -30,7 +30,7 @@ license: CC BY-NC-SA 4.0 International
 
 This bilingual course introduces university-level geography and applies it in two interdisciplinary studies. It is intended for prospective students, beginners and independent learners. Basic arithmetic, percentages and coordinates are sufficient at the start. A GIS is optional for the manual calculations.
 
-You will learn to check maps and data for scale, provenance and dates, explain physical and social processes spatially, and evaluate conclusions against uncertainty. Seven modules contain 23 lessons. Every lesson has a figure, a worked example and three exercises with expandable solutions.
+You will learn to check maps and data for scale, provenance and dates, explain physical and social processes spatially, and evaluate conclusions against uncertainty. Eight modules contain 26 lessons. Every lesson has a figure, a worked example and three exercises with expandable solutions.
 
 ## Modules and lessons {#S2}
 
@@ -91,6 +91,14 @@ Elective extension after the foundations: risk, land-cover validation, spatial m
 - [M7-L2 – Classifying and validating land cover](30-M07-L02.md)
 - [M7-L3 – Spatial model evaluation and blocked cross-validation](30-M07-L03.md)
 - [M7-L4 – Spatial planning and multi-criteria analysis](30-M07-L04.md)
+
+### M8 – Modelling and independent research
+
+Evaluate hydrological models, interpolate spatial data and document independent research.
+
+- [M8-L1 – Hydrological models and model evaluation](30-M08-L01.md)
+- [M8-L2 – Spatial interpolation and uncertainty](30-M08-L02.md)
+- [M8-L3 – Independent research project and data documentation](30-M08-L03.md)
 
 ## Course companions {#S3}
 

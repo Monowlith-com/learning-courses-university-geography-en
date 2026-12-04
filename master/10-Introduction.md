@@ -2,9 +2,9 @@
 document_id: university_geography_en:introduction
 series_id: university_geography_en:_index
 series_part: 1
-document_version: 1.0.1
+document_version: 1.0.2
 created: '2026-12-02'
-updated: '2026-12-03'
+updated: '2026-12-04'
 title: Introduction – University · Geography
 author: Stephan Kühn
 document_type: Introduction
@@ -59,6 +59,8 @@ Geology and hydrology explain materials, relief and water movement. Meteorology 
 Geographical work connects observation of a spatial situation with a testable explanation and a reasoned assessment of its scope. The [course overview](20-Overview.md) leads from maps, scale and basic processes through geographic information science and empirical methods to two case studies that apply this way of thinking.
 
 The subsequent [advanced module](30-M07-L01.md) progresses from risk assessment and remote-sensing validation to spatial model evaluation and planning decisions.
+
+The subsequent [module M8](30-M08-L01.md) deepens model evaluation and interpolation and leads to independent research.
 
 ## Sources {#S9}
 

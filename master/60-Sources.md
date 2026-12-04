@@ -1,10 +1,10 @@
 ---
 document_id: university_geography_en:sources
 series_id: university_geography_en:_index
-series_part: 27
-document_version: 1.0.2
+series_part: 30
+document_version: 1.0.3
 created: '2026-11-27'
-updated: '2026-12-03'
+updated: '2026-12-04'
 title: Sources
 author: Stephan Kühn
 document_type: Companion
@@ -63,6 +63,17 @@ The references support concepts and curricular choices. Numerical inputs, fictio
 - [University of British Columbia – Major in Environment and Sustainability](<https://geog.ubc.ca/undergraduate/ba-environment-sustainability/major/>) · Bachelor: environmental concentration and required research and methods coursework · Last accessed: 2026-12-03 · Used in: [Study path](50-Study-Path.md)
 - [Universität Bonn – M.Sc. Geographie](<https://www.geographie.uni-bonn.de/de/studium/studiengaenge/master/msc>) · Structure: research spectrum, philosophy of science, methods and choice of specialisation · Last accessed: 2026-12-03 · Used in: [Study path](50-Study-Path.md)
 - [Utrecht University – Spatial Planning: Courses](<https://students.uu.nl/en/geo/spatial-planning/academics/courses>) · Master: planning theory, sustainable cities, advanced methodology and electives · Last accessed: 2026-12-03 · Used in: [Study path](50-Study-Path.md)
+
+- [Harmel, Baffaut & Douglas-Mankin – Review and development of ASABE Engineering Practice 621](<https://pubs.usgs.gov/publication/70199027>) · Abstract; intended use, calibration, validation and performance metrics · Last accessed: 2026-12-03 · Used in: [M8-L1](30-M08-L01.md)
+- [USGS – Can hydrological models benefit from using global soil moisture, evapotranspiration, and runoff products as calibration targets?](<https://www.usgs.gov/publications/can-hydrological-models-benefit-using-global-soil-moisture-evapotranspiration-and>) · 2023, abstract: ambiguity of streamflow-only calibration · Last accessed: 2026-12-03 · Used in: [M8-L1](30-M08-L01.md)
+- [QGIS Documentation 3.44 – Räumliche Analyse (Interpolation)](<https://doc.qgis.org/3.44/de/docs/gentle_gis_introduction/spatial_analysis_interpolation.html>) · Sections 11.2–11.3: interpolation, inverse distance weighting and limitations · Last accessed: 2026-12-03 · Used in: [M8-L2](30-M08-L02.md)
+- [UK Data Service – Prepare your data collection for deposit](<https://ukdataservice.ac.uk/help/deposit-data/prepare-your-data-for-deposit/>) · Documentation, quality assurance, anonymisation and metadata · Last accessed: 2026-12-03 · Used in: [M8-L3](30-M08-L03.md)
+- [UK Data Service – Depositing data: FAQs](<https://ukdataservice.ac.uk/help/deposit-data/faqs-help-depositing-data-uk-data-service/>) · Section What is metadata? · Last accessed: 2026-12-03 · Used in: [M8-L3](30-M08-L03.md)
+- [Roberts et al. (2017) – Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure](<https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/ecog.02881>) · Abstract: blocked validation for dependent observations · Last accessed: 2026-12-03 · Used in: [M8-L3](30-M08-L03.md)
+- [World Bank DIME Wiki – Difference-in-Differences](<https://dimewiki.worldbank.org/Difference-in-Differences>) · Overview and Equal Trends Assumption · Last accessed: 2026-12-03 · Used in: [M8-L3](30-M08-L03.md)
+- [USGS – Landsat Surface Temperature](<https://www.usgs.gov/landsat-missions/landsat-surface-temperature>) · Product definition: surface temperature in kelvin · Last accessed: 2026-12-03 · Used in: [M8-L3](30-M08-L03.md)
+- [Universität Heidelberg – Modulhandbuch Master Geographie](<https://www.uni-heidelberg.de/md/chemgeo/studium/geographie_master/modulhandbuch_master_geographie_aktuell.pdf>) · Research groups FH/FP/FG, geographical methods GM · Last accessed: 2026-12-03 · Used in: [Study path](50-Study-Path.md)
+- [Universität Zürich – MSc Geographie, Modulkatalog 21.09.2026](<https://www.mnf.uzh.ch/dam/jcr%3A5f015297-6653-48f1-80f6-41b70e72322e/GEO_MSc_Modulkatalog_2026-09-21.pdf>) · GEO410/511/512, GEO475 hydrology, GEO877 spatial algorithms, GEO885 GIS project · Last accessed: 2026-12-03 · Used in: [Study path](50-Study-Path.md)
 
 ## Return to the course {#S2}
 

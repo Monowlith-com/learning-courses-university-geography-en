@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Before-and-after comparison</title><desc>T falls from 34 to 30 °C; V from 33 to 32 °C. Difference in changes: −3 °C.</desc><rect width="960" height="600" fill="white"/><g font-family="Arial,sans-serif">
+<text x="40" y="54" font-size="29" text-anchor="start" fill="#17324a">Before-and-after comparison</text>
+<path d="M40 75L920 75" fill="none" stroke="#677b8e" stroke-width="3"/>
+<path d="M245 150L715 390" fill="none" stroke="#246b91" stroke-width="5"/>
+<circle cx="245" cy="150" r="8" fill="#246b91"/>
+<circle cx="715" cy="390" r="8" fill="#246b91"/>
+<text x="210" y="157" font-size="22" text-anchor="end" fill="#246b91">T 34 °C</text>
+<text x="740" y="397" font-size="22" text-anchor="start" fill="#246b91">30 °C</text>
+<path d="M245 210L715 270" fill="none" stroke="#a65922" stroke-width="5"/>
+<circle cx="245" cy="210" r="8" fill="#a65922"/>
+<circle cx="715" cy="270" r="8" fill="#a65922"/>
+<text x="210" y="217" font-size="22" text-anchor="end" fill="#a65922">V 33 °C</text>
+<text x="740" y="277" font-size="22" text-anchor="start" fill="#a65922">32 °C</text>
+<text x="245" y="490" font-size="22" text-anchor="middle" fill="#17324a">Before</text>
+<text x="715" y="490" font-size="22" text-anchor="middle" fill="#17324a">After</text>
+<text x="480" y="550" font-size="25" text-anchor="middle" fill="#17324a">Difference in changes: −3 °C</text>
+</g></svg>

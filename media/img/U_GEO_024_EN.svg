@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Storage model over three days</title><desc>Inflow 20, 0, 8 mm; release 10, 5, 6.5 mm; remaining storage 10, 5, 6.5 mm.</desc><rect width="960" height="600" fill="white"/><g font-family="Arial,sans-serif">
+<text x="40" y="54" font-size="29" text-anchor="start" fill="#17324a">Storage model over three days</text>
+<path d="M40 75L920 75" fill="none" stroke="#677b8e" stroke-width="3"/>
+<rect x="90" y="155" width="48" height="300" rx="3" fill="#246b91"/>
+<text x="114" y="143" font-size="22" text-anchor="middle" fill="#17324a">20</text>
+<rect x="150" y="305" width="48" height="150" rx="3" fill="#a65922"/>
+<text x="174" y="293" font-size="22" text-anchor="middle" fill="#17324a">10</text>
+<rect x="210" y="305" width="48" height="150" rx="3" fill="#73808c"/>
+<text x="234" y="293" font-size="22" text-anchor="middle" fill="#17324a">10</text>
+<text x="180" y="490" font-size="22" text-anchor="middle" fill="#17324a">Day 1</text>
+<rect x="390" y="455" width="48" height="1" rx="3" fill="#246b91"/>
+<text x="414" y="443" font-size="22" text-anchor="middle" fill="#17324a">0</text>
+<rect x="450" y="380" width="48" height="75" rx="3" fill="#a65922"/>
+<text x="474" y="368" font-size="22" text-anchor="middle" fill="#17324a">5</text>
+<rect x="510" y="380" width="48" height="75" rx="3" fill="#73808c"/>
+<text x="534" y="368" font-size="22" text-anchor="middle" fill="#17324a">5</text>
+<text x="480" y="490" font-size="22" text-anchor="middle" fill="#17324a">Day 2</text>
+<rect x="690" y="335" width="48" height="120" rx="3" fill="#246b91"/>
+<text x="714" y="323" font-size="22" text-anchor="middle" fill="#17324a">8</text>
+<rect x="750" y="357.5" width="48" height="97.5" rx="3" fill="#a65922"/>
+<text x="774" y="345.5" font-size="22" text-anchor="middle" fill="#17324a">6.5</text>
+<rect x="810" y="357.5" width="48" height="97.5" rx="3" fill="#73808c"/>
+<text x="834" y="345.5" font-size="22" text-anchor="middle" fill="#17324a">6.5</text>
+<text x="780" y="490" font-size="22" text-anchor="middle" fill="#17324a">Day 3</text>
+<path d="M65 455L900 455" fill="none" stroke="#677b8e" stroke-width="3"/>
+<text x="70" y="115" font-size="22" text-anchor="start" fill="#17324a">mm</text>
+<rect x="100" y="545" width="22" height="22" rx="3" fill="#246b91"/>
+<text x="130" y="563" font-size="21" text-anchor="start" fill="#17324a">Inflow</text>
+<rect x="390" y="545" width="22" height="22" rx="3" fill="#a65922"/>
+<text x="420" y="563" font-size="21" text-anchor="start" fill="#17324a">Release</text>
+<rect x="680" y="545" width="22" height="22" rx="3" fill="#73808c"/>
+<text x="710" y="563" font-size="21" text-anchor="start" fill="#17324a">Storage</text>
+</g></svg>

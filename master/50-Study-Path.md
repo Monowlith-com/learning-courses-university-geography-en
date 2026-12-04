@@ -1,10 +1,10 @@
 ---
 document_id: university_geography_en:study-path
 series_id: university_geography_en:_index
-series_part: 26
-document_version: 1.0.2
+series_part: 29
+document_version: 1.0.3
 created: '2026-11-27'
-updated: '2026-12-03'
+updated: '2026-12-04'
 title: Study path
 author: Stephan Kühn
 document_type: Companion
@@ -44,6 +44,8 @@ The projects practise choosing a study unit, comparing scenarios and communicati
 
 **Bachelor elective and bachelor–master bridge:** Begin M7 after M4–M6. Check whether you can explain probabilities, weighted means, reference sampling and spatial autocorrelation. Revisit M2-L3, M4-L3 and M5-L1 if necessary. M7-L1 integrates physical and human geography; M7-L2/L3 deepen independent research methods, and M7-L4 spatial planning. Complete a documented model or map evaluation and explain uncertainty. The course does not replace supervised fieldwork, university placements or a master’s thesis.
 
+**Master orientation:** After M7, work through [M8-L1](30-M08-L01.md) and [M8-L2](30-M08-L02.md). Finish with [M8-L3](30-M08-L03.md): research question, traceable data provenance, model choice, uncertainty assessment and reproducible report. This independent exercise does not replace a supervised master’s thesis.
+
 ## Curriculum references {#S3}
 
 - [Universität Heidelberg – Modulhandbuch zum Bachelorstudiengang Geographie](<https://backend.chemgeo.uni-heidelberg.de/de/dokumente/mhb-bsc-geographie13112019-aktuelle-version/download>) · 13 Nov 2019; BSc 100%; foundations in physical and human geography, geoinformatics, fieldwork and applied geography · Last accessed: 2026-11-27
@@ -56,5 +58,8 @@ The projects practise choosing a study unit, comparing scenarios and communicati
 - [University of British Columbia – Major in Environment and Sustainability](<https://geog.ubc.ca/undergraduate/ba-environment-sustainability/major/>) · Bachelor: environmental concentration and required research and methods coursework · Last accessed: 2026-12-03
 - [Universität Bonn – M.Sc. Geographie](<https://www.geographie.uni-bonn.de/de/studium/studiengaenge/master/msc>) · Structure: research spectrum, philosophy of science, methods and choice of specialisation · Last accessed: 2026-12-03
 - [Utrecht University – Spatial Planning: Courses](<https://students.uu.nl/en/geo/spatial-planning/academics/courses>) · Master: planning theory, sustainable cities, advanced methodology and electives · Last accessed: 2026-12-03
+
+- [Universität Heidelberg – Modulhandbuch Master Geographie](<https://www.uni-heidelberg.de/md/chemgeo/studium/geographie_master/modulhandbuch_master_geographie_aktuell.pdf>) · Research groups FH/FP/FG, geographical methods GM · Last accessed: 2026-12-03
+- [Universität Zürich – MSc Geographie, Modulkatalog 21.09.2026](<https://www.mnf.uzh.ch/dam/jcr%3A5f015297-6653-48f1-80f6-41b70e72322e/GEO_MSc_Modulkatalog_2026-09-21.pdf>) · GEO410/511/512, GEO475 hydrology, GEO877 spatial algorithms, GEO885 GIS project · Last accessed: 2026-12-03
 
 [Course overview](20-Overview.md) · [Sources](60-Sources.md)
